@@ -1,0 +1,4 @@
+
+# Vagrant
+*.box
+.vagrant/
